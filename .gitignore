@@ -1,0 +1,47 @@
+# Secrets
+phpApi/config.php
+phpApi/secret.php
+*.pem
+*.key
+*.jks
+*.keystore
+android/key.properties
+.env
+
+# Old files
+phpApi/README.txt
+phpApi/check.php
+
+# Flutter and Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+*.iml
+*.log
+
+# Android and iOS
+android/.gradle/
+android/local.properties
+android/app/debug/
+android/app/profile/
+android/app/release/
+ios/Pods/
+
+# Editors and system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Large files and backups
+*.apk
+*.aab
+*.zip
+*.mp4
+*.sql.gz
+phpApi_old/
